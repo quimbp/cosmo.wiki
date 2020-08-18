@@ -1,0 +1,13 @@
+# Introduction
+
+The cosmo utilities combine a Lagrangian model and a data viewer to calculate the evolution of Lagrangian trajectories and visualize it. It is an open source project developped duuring the COSMO project (CTM2016-79474-R, MINECO/FEDER, UE)
+
+The code has been developed under Centos and Ubuntu systems, using the GNU Fortran (GCC) 4.8.5 compiler and the Fortran 90 netcdf library version 4.3.3.1 and python versions 3.6.3 and 3.8.
+
+# Video tutorials
+
+1. Installation of cosmo: [Ubuntu](https://nuvol.cmima.csic.es/owncloud/s/jxisD2BPW5p0vlN) and [Centos](https://nuvol.cmima.csic.es/owncloud/s/i4ROruTxsWv0g4U) systems.
+2. [First map](https://nuvol.cmima.csic.es/owncloud/s/ife6tfcS6g4ZwYc)
+3. Adding layers
+4. Calculating and visualizing trajectories
+
