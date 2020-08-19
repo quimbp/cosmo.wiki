@@ -7,10 +7,11 @@ The code has been developed under Centos and Ubuntu systems, using the GNU Fortr
 # Video tutorials
 
 1. Installation of cosmo: [Ubuntu](https://nuvol.cmima.csic.es/owncloud/s/jxisD2BPW5p0vlN) and [Centos](https://nuvol.cmima.csic.es/owncloud/s/i4ROruTxsWv0g4U) systems.
-
     > Example of cosmo-view main widget and default map ([here](https://nuvol.cmima.csic.es/owncloud/s/PhwW3K63xFeXC4S))
 
 2. [First map](https://nuvol.cmima.csic.es/owncloud/s/ife6tfcS6g4ZwYc)
+    > The first map example ([here](https://nuvol.cmima.csic.es/owncloud/s/VBO4RohXQ4LlkPT))
+
 3. Adding layers
 4. Calculating and visualizing trajectories
 
