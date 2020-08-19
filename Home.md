@@ -10,8 +10,10 @@ The code has been developed under Centos and Ubuntu systems, using the GNU Fortr
     > Example of cosmo-view main widget and default map ([here](https://nuvol.cmima.csic.es/owncloud/s/PhwW3K63xFeXC4S))
 
 2. [First map](https://nuvol.cmima.csic.es/owncloud/s/ife6tfcS6g4ZwYc)
-    > The first map example ([here](https://nuvol.cmima.csic.es/owncloud/s/VBO4RohXQ4LlkPT))
+    > The result of the first map is [here](https://nuvol.cmima.csic.es/owncloud/s/VBO4RohXQ4LlkPT).
 
-3. Adding layers
-4. Calculating and visualizing trajectories
+3. [Adding layers](https://nuvol.cmima.csic.es/owncloud/s/awKHMsnoohAS3hK)
+    > The adding layers final map is [here](https://nuvol.cmima.csic.es/owncloud/s/upd1zM8ku0MvQVF).
+
+
 
